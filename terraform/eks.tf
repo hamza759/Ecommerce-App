@@ -1,9 +1,10 @@
 module "eks" {
 
   source  = "terraform-aws-modules/eks/aws"
-  version = "19.15.1"
+  version = "19.17.2" 
 
   cluster_name                   = local.name
+  cluster_version                = "1.28"  # Added cluster version
   cluster_endpoint_public_access = true
 
   cluster_addons = {
@@ -26,7 +27,7 @@ module "eks" {
 
   eks_managed_node_group_defaults = {
 
-    instance_types = ["t2.large"]
+    instance_types = ["t2.medium"]
 
     attach_cluster_primary_security_group = true
 
@@ -40,7 +41,7 @@ module "eks" {
       max_size     = 3
       desired_size = 2
 
-      instance_types = ["t2.large"]
+      instance_types = ["t2.medium"]
       capacity_type  = "SPOT"
 
       disk_size = 35 
