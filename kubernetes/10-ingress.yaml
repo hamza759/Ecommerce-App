@@ -10,10 +10,10 @@ metadata:
 spec:
   tls:
   - hosts:
-    - easyshop.a867d3ca2cc834d3e9e0dbc527dd2716-90ed77d328669bda.elb.eu-west-1.amazonaws.com.nip.io
+    - easyshop.3.250.110.41.nip.io
     secretName: easyshop-tls-secret  # Cert-Manager will manage this
   rules:
-  - host: easyshop.letsdeployit.com
+  - host: easyshop.3.250.110.41.nip.io
     http:
       paths:
       - path: /
@@ -23,4 +23,3 @@ spec:
             name: easyshop-service
             port:
               number: 80
-
