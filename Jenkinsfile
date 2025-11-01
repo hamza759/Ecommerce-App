@@ -24,7 +24,7 @@ pipeline {
         stage('Clone Repository') {
             steps {
                 script {
-                    clone("https://github.com/hamza759/tws-e-commerce-app.git","master")
+                    clone("https://github.com/hamza759/Ecommerce-App.git","main")
                 }
             }
         }
