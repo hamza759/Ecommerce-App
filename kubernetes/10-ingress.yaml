@@ -11,7 +11,6 @@ spec:
   tls:
   - hosts:
     - easyshop.a867d3ca2cc834d3e9e0dbc527dd2716-90ed77d328669bda.elb.eu-west-1.amazonaws.com.nip.io
-    - easyshop.letsdeployit.com
     secretName: easyshop-tls-secret  # Cert-Manager will manage this
   rules:
   - host: easyshop.letsdeployit.com
